@@ -14,11 +14,11 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 👷 Check out what I'm currently working on
 
-- [lokal-ninja/massachusetts](https://github.com/lokal-ninja/massachusetts) -  (4 days ago)
-- [lokal-ninja/madrid](https://github.com/lokal-ninja/madrid) -  (4 days ago)
-- [lokal-ninja/pais-vasco](https://github.com/lokal-ninja/pais-vasco) -  (4 days ago)
-- [lokal-ninja/franche-comte](https://github.com/lokal-ninja/franche-comte) -  (4 days ago)
-- [lokal-ninja/guyane](https://github.com/lokal-ninja/guyane) -  (4 days ago)
+- [lokal-ninja/massachusetts](https://github.com/lokal-ninja/massachusetts) -  (5 days ago)
+- [lokal-ninja/madrid](https://github.com/lokal-ninja/madrid) -  (5 days ago)
+- [lokal-ninja/pais-vasco](https://github.com/lokal-ninja/pais-vasco) -  (5 days ago)
+- [lokal-ninja/franche-comte](https://github.com/lokal-ninja/franche-comte) -  (5 days ago)
+- [lokal-ninja/guyane](https://github.com/lokal-ninja/guyane) -  (5 days ago)
 
 #### 🌱 My latest projects
 
@@ -56,10 +56,10 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### ⭐ Recent stars
 
-- [person6423/pvz-vanilla-recon](https://github.com/person6423/pvz-vanilla-recon) - A completely clean and featureless decompilation/reconstruction of Plants vs. Zombies OG (1 day ago)
-- [AbuDhabi/linux-colonize](https://github.com/AbuDhabi/linux-colonize) - Native port of Sid Meier&#39;s Colonization for Linux (3 days ago)
-- [lucavix/wipeout1987](https://github.com/lucavix/wipeout1987) - A top-down pixel-art tribute to WipEout (3 days ago)
-- [tstone-1/biing-engine](https://github.com/tstone-1/biing-engine) - Experimental Biing! engine and trainer. Requires your own original game files. (3 days ago)
+- [person6423/pvz-vanilla-recon](https://github.com/person6423/pvz-vanilla-recon) - A completely clean and featureless decompilation/reconstruction of Plants vs. Zombies OG (2 days ago)
+- [AbuDhabi/linux-colonize](https://github.com/AbuDhabi/linux-colonize) - Native port of Sid Meier&#39;s Colonization for Linux (4 days ago)
+- [lucavix/wipeout1987](https://github.com/lucavix/wipeout1987) - A top-down pixel-art tribute to WipEout (4 days ago)
+- [tstone-1/biing-engine](https://github.com/tstone-1/biing-engine) - Experimental Biing! engine and trainer. Requires your own original game files. (4 days ago)
 - [alexmyczko/bubbros](https://github.com/alexmyczko/bubbros) - Adopt from sf.net Bub n Bros for port to Python3 (1 week ago)
 
 #### 👯 Check out some of my recent followers
