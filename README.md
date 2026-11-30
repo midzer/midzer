@@ -64,11 +64,11 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 👯 Check out some of my recent followers
 
+- [ZaDarkSide](https://github.com/ZaDarkSide)
 - [cartoonzine](https://github.com/cartoonzine)
 - [touficmamdouh](https://github.com/touficmamdouh)
 - [aggeloskoutanis](https://github.com/aggeloskoutanis)
 - [developwithAhsan](https://github.com/developwithAhsan)
-- [Dvurechensky](https://github.com/Dvurechensky)
 
 #### 📫 How to reach me
 
