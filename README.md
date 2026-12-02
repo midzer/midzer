@@ -56,10 +56,10 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### ⭐ Recent stars
 
-- [person6423/pvz-vanilla-recon](https://github.com/person6423/pvz-vanilla-recon) - A completely clean and featureless decompilation/reconstruction of Plants vs. Zombies OG (4 days ago)
-- [AbuDhabi/linux-colonize](https://github.com/AbuDhabi/linux-colonize) - Native port of Sid Meier&#39;s Colonization for Linux (6 days ago)
-- [lucavix/wipeout1987](https://github.com/lucavix/wipeout1987) - A top-down pixel-art tribute to WipEout (6 days ago)
-- [tstone-1/biing-engine](https://github.com/tstone-1/biing-engine) - Experimental Biing! engine and trainer. Requires your own original game files. (6 days ago)
+- [person6423/pvz-vanilla-recon](https://github.com/person6423/pvz-vanilla-recon) - A completely clean and featureless decompilation/reconstruction of Plants vs. Zombies OG (5 days ago)
+- [AbuDhabi/linux-colonize](https://github.com/AbuDhabi/linux-colonize) - Native port of Sid Meier&#39;s Colonization for Linux (1 week ago)
+- [lucavix/wipeout1987](https://github.com/lucavix/wipeout1987) - A top-down pixel-art tribute to WipEout (1 week ago)
+- [tstone-1/biing-engine](https://github.com/tstone-1/biing-engine) - Experimental Biing! engine and trainer. Requires your own original game files. (1 week ago)
 - [alexmyczko/bubbros](https://github.com/alexmyczko/bubbros) - Adopt from sf.net Bub n Bros for port to Python3 (1 week ago)
 
 #### 👯 Check out some of my recent followers
