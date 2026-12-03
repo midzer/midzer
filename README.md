@@ -14,8 +14,8 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 👷 Check out what I'm currently working on
 
+- [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (1 day ago)
 - [lokal-ninja/massachusetts](https://github.com/lokal-ninja/massachusetts) -  (1 week ago)
-- [lokal-ninja/madrid](https://github.com/lokal-ninja/madrid) -  (1 week ago)
 - [lokal-ninja/pais-vasco](https://github.com/lokal-ninja/pais-vasco) -  (1 week ago)
 - [lokal-ninja/franche-comte](https://github.com/lokal-ninja/franche-comte) -  (1 week ago)
 - [lokal-ninja/guyane](https://github.com/lokal-ninja/guyane) -  (1 week ago)
@@ -44,7 +44,7 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 - [https://midzer.de/stories-from-lalaland](https://midzer.de/stories-from-lalaland) (4 months ago)
 - [https://midzer.de/trigger-words](https://midzer.de/trigger-words) (5 months ago)
-- [https://midzer.de/winter-mood](https://midzer.de/winter-mood) (11 months ago)
+- [https://midzer.de/winter-mood](https://midzer.de/winter-mood) (1 year ago)
 - [https://midzer.de/a-retrospective-about-blogging-for-a-decade](https://midzer.de/a-retrospective-about-blogging-for-a-decade) (1 year ago)
 - [https://midzer.de/omas-kaesetorte](https://midzer.de/omas-kaesetorte) (2 years ago)
 
@@ -56,11 +56,11 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### ⭐ Recent stars
 
-- [person6423/pvz-vanilla-recon](https://github.com/person6423/pvz-vanilla-recon) - A completely clean and featureless decompilation/reconstruction of Plants vs. Zombies OG (5 days ago)
+- [benbaker76/OpenSWOS](https://github.com/benbaker76/OpenSWOS) - An open-source C port of Sensible World of Soccer (Amiga), for Windows, macOS, Linux, Amiga and the web, with online multiplayer. (1 day ago)
+- [person6423/pvz-vanilla-recon](https://github.com/person6423/pvz-vanilla-recon) - A completely clean and featureless decompilation/reconstruction of Plants vs. Zombies OG (6 days ago)
 - [AbuDhabi/linux-colonize](https://github.com/AbuDhabi/linux-colonize) - Native port of Sid Meier&#39;s Colonization for Linux (1 week ago)
 - [lucavix/wipeout1987](https://github.com/lucavix/wipeout1987) - A top-down pixel-art tribute to WipEout (1 week ago)
 - [tstone-1/biing-engine](https://github.com/tstone-1/biing-engine) - Experimental Biing! engine and trainer. Requires your own original game files. (1 week ago)
-- [alexmyczko/bubbros](https://github.com/alexmyczko/bubbros) - Adopt from sf.net Bub n Bros for port to Python3 (1 week ago)
 
 #### 👯 Check out some of my recent followers
 
