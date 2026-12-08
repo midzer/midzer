@@ -14,11 +14,11 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 👷 Check out what I'm currently working on
 
-- [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (5 days ago)
-- [lokal-ninja/massachusetts](https://github.com/lokal-ninja/massachusetts) -  (1 week ago)
-- [lokal-ninja/pais-vasco](https://github.com/lokal-ninja/pais-vasco) -  (1 week ago)
-- [lokal-ninja/franche-comte](https://github.com/lokal-ninja/franche-comte) -  (1 week ago)
-- [lokal-ninja/guyane](https://github.com/lokal-ninja/guyane) -  (1 week ago)
+- [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (6 days ago)
+- [lokal-ninja/massachusetts](https://github.com/lokal-ninja/massachusetts) -  (2 weeks ago)
+- [lokal-ninja/pais-vasco](https://github.com/lokal-ninja/pais-vasco) -  (2 weeks ago)
+- [lokal-ninja/franche-comte](https://github.com/lokal-ninja/franche-comte) -  (2 weeks ago)
+- [lokal-ninja/guyane](https://github.com/lokal-ninja/guyane) -  (2 weeks ago)
 
 #### 🌱 My latest projects
 
@@ -56,8 +56,8 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### ⭐ Recent stars
 
-- [mattsumi/peggleport](https://github.com/mattsumi/peggleport) - Open source engine for Peggle Deluxe and Peggle Nights (1 day ago)
-- [benbaker76/OpenSWOS](https://github.com/benbaker76/OpenSWOS) - An open-source C port of Sensible World of Soccer (Amiga), for Windows, macOS, Linux, Amiga and the web, with online multiplayer. (5 days ago)
+- [mattsumi/peggleport](https://github.com/mattsumi/peggleport) - Open source engine for Peggle Deluxe and Peggle Nights (2 days ago)
+- [benbaker76/OpenSWOS](https://github.com/benbaker76/OpenSWOS) - An open-source C port of Sensible World of Soccer (Amiga), for Windows, macOS, Linux, Amiga and the web, with online multiplayer. (6 days ago)
 - [person6423/pvz-vanilla-recon](https://github.com/person6423/pvz-vanilla-recon) - A completely clean and featureless decompilation/reconstruction of Plants vs. Zombies OG (1 week ago)
 - [AbuDhabi/linux-colonize](https://github.com/AbuDhabi/linux-colonize) - Native port of Sid Meier&#39;s Colonization for Linux (1 week ago)
 - [lucavix/wipeout1987](https://github.com/lucavix/wipeout1987) - A top-down pixel-art tribute to WipEout (1 week ago)
