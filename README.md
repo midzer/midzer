@@ -14,7 +14,7 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 👷 Check out what I'm currently working on
 
-- [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (1 week ago)
+- [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (today)
 - [lokal-ninja/massachusetts](https://github.com/lokal-ninja/massachusetts) -  (2 weeks ago)
 - [lokal-ninja/pais-vasco](https://github.com/lokal-ninja/pais-vasco) -  (2 weeks ago)
 - [lokal-ninja/franche-comte](https://github.com/lokal-ninja/franche-comte) -  (2 weeks ago)
@@ -42,11 +42,11 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 📜 My recent blog posts
 
+- [https://midzer.de/the-longest-yard](https://midzer.de/the-longest-yard) (today)
 - [https://midzer.de/stories-from-lalaland](https://midzer.de/stories-from-lalaland) (4 months ago)
 - [https://midzer.de/trigger-words](https://midzer.de/trigger-words) (5 months ago)
 - [https://midzer.de/winter-mood](https://midzer.de/winter-mood) (1 year ago)
 - [https://midzer.de/a-retrospective-about-blogging-for-a-decade](https://midzer.de/a-retrospective-about-blogging-for-a-decade) (1 year ago)
-- [https://midzer.de/omas-kaesetorte](https://midzer.de/omas-kaesetorte) (2 years ago)
 
 #### 📓 Gists I wrote
 
@@ -56,19 +56,19 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### ⭐ Recent stars
 
-- [mattsumi/peggleport](https://github.com/mattsumi/peggleport) - Open source engine for Peggle Deluxe and Peggle Nights (3 days ago)
+- [sevenfm/Ja2_fix](https://github.com/sevenfm/Ja2_fix) (1 day ago)
+- [sevenfm/SDO_AI](https://github.com/sevenfm/SDO_AI) - Stock Data Overhaul mod with tweaks (1 day ago)
+- [fraktvred/fraktvlizer](https://github.com/fraktvred/fraktvlizer) - Desktop VJ application for live visuals, written in Rust (1 day ago)
+- [mattsumi/peggleport](https://github.com/mattsumi/peggleport) - Open source engine for Peggle Deluxe and Peggle Nights (4 days ago)
 - [benbaker76/OpenSWOS](https://github.com/benbaker76/OpenSWOS) - An open-source C port of Sensible World of Soccer (Amiga), for Windows, macOS, Linux, Amiga and the web, with online multiplayer. (1 week ago)
-- [person6423/pvz-vanilla-recon](https://github.com/person6423/pvz-vanilla-recon) - A completely clean and featureless decompilation/reconstruction of Plants vs. Zombies OG (1 week ago)
-- [AbuDhabi/linux-colonize](https://github.com/AbuDhabi/linux-colonize) - Native port of Sid Meier&#39;s Colonization for Linux (2 weeks ago)
-- [lucavix/wipeout1987](https://github.com/lucavix/wipeout1987) - A top-down pixel-art tribute to WipEout (2 weeks ago)
 
 #### 👯 Check out some of my recent followers
 
+- [hashanmadusha99-tech](https://github.com/hashanmadusha99-tech)
 - [ZaDarkSide](https://github.com/ZaDarkSide)
 - [cartoonzine](https://github.com/cartoonzine)
 - [touficmamdouh](https://github.com/touficmamdouh)
 - [aggeloskoutanis](https://github.com/aggeloskoutanis)
-- [developwithAhsan](https://github.com/developwithAhsan)
 
 #### 📫 How to reach me
 
