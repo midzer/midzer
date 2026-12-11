@@ -14,28 +14,28 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 👷 Check out what I'm currently working on
 
-- [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (today)
-- [lokal-ninja/haute-normandie](https://github.com/lokal-ninja/haute-normandie) -  (2 weeks ago)
-- [lokal-ninja/franche-comte](https://github.com/lokal-ninja/franche-comte) -  (2 weeks ago)
-- [lokal-ninja/venezuela](https://github.com/lokal-ninja/venezuela) -  (2 weeks ago)
-- [lokal-ninja/centre](https://github.com/lokal-ninja/centre) -  (2 weeks ago)
+- [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (1 day ago)
+- [lokal-ninja/michigan](https://github.com/lokal-ninja/michigan) -  (2 weeks ago)
+- [lokal-ninja/argentina](https://github.com/lokal-ninja/argentina) -  (2 weeks ago)
+- [lokal-ninja/colombia](https://github.com/lokal-ninja/colombia) -  (2 weeks ago)
+- [lokal-ninja/mexico](https://github.com/lokal-ninja/mexico) -  (2 weeks ago)
 
 #### 🌱 My latest projects
 
+- [midzer/diday-dachau](https://github.com/midzer/diday-dachau) - 
 - [midzer/civ4bot](https://github.com/midzer/civ4bot) - Serve quotes from Civilization 4 to a mastodon instance
 - [midzer/ja2map](https://github.com/midzer/ja2map) - Zoomable Jagged Alliance 2 Radarmap
 - [midzer/minislug](https://github.com/midzer/minislug) - Metal Slug clone in SDL2
 - [midzer/mazeofgalious](https://github.com/midzer/mazeofgalious) - Originally a Konami game for the MSX computer system
-- [midzer/nazghul](https://github.com/midzer/nazghul) - Ultima-like game ported for the web
 
 #### 🔭 Latest releases I've contributed to
 
-- [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) ([1.0.2](https://github.com/nordstjernen-web/weststar-sdl-browser/releases/tag/1.0.2), today) - Weststar web browser, implemented in C, using SDL.
+- [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) ([1.0.2](https://github.com/nordstjernen-web/weststar-sdl-browser/releases/tag/1.0.2), 1 day ago) - Weststar web browser, implemented in C, using SDL.
 - [midzer/tobii](https://github.com/midzer/tobii) ([v3.2.1](https://github.com/midzer/tobii/releases/tag/v3.2.1), 1 month ago) - An accessible, open-source lightbox with no dependencies
 
 #### 🔨 Latest Pull Requests I published
 
-- [prevent window recreation](https://github.com/nordstjernen-web/weststar-sdl-browser/pull/20) on [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) (today)
+- [prevent window recreation](https://github.com/nordstjernen-web/weststar-sdl-browser/pull/20) on [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) (1 day ago)
 - [improve load performance](https://github.com/opengaming/osgameclones/pull/4728) on [opengaming/osgameclones](https://github.com/opengaming/osgameclones) (7 months ago)
 - [showreels in lightbox](https://github.com/godotengine/godot-website/pull/1146) on [godotengine/godot-website](https://github.com/godotengine/godot-website) (1 year ago)
 - [update lightbox](https://github.com/godotengine/godot-website/pull/1145) on [godotengine/godot-website](https://github.com/godotengine/godot-website) (1 year ago)
@@ -43,7 +43,7 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 📜 My recent blog posts
 
-- [https://midzer.de/the-longest-yard](https://midzer.de/the-longest-yard) (today)
+- [https://midzer.de/the-longest-yard](https://midzer.de/the-longest-yard) (1 day ago)
 - [https://midzer.de/stories-from-lalaland](https://midzer.de/stories-from-lalaland) (4 months ago)
 - [https://midzer.de/trigger-words](https://midzer.de/trigger-words) (5 months ago)
 - [https://midzer.de/winter-mood](https://midzer.de/winter-mood) (1 year ago)
@@ -57,11 +57,11 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### ⭐ Recent stars
 
-- [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) - Weststar web browser, implemented in C, using SDL. (today)
-- [sevenfm/Ja2_fix](https://github.com/sevenfm/Ja2_fix) (1 day ago)
-- [sevenfm/SDO_AI](https://github.com/sevenfm/SDO_AI) - Stock Data Overhaul mod with tweaks (1 day ago)
-- [fraktvred/fraktvlizer](https://github.com/fraktvred/fraktvlizer) - Desktop VJ application for live visuals, written in Rust (1 day ago)
-- [mattsumi/peggleport](https://github.com/mattsumi/peggleport) - Open source engine for Peggle Deluxe and Peggle Nights (4 days ago)
+- [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) - Weststar web browser, implemented in C, using SDL. (1 day ago)
+- [sevenfm/Ja2_fix](https://github.com/sevenfm/Ja2_fix) (2 days ago)
+- [sevenfm/SDO_AI](https://github.com/sevenfm/SDO_AI) - Stock Data Overhaul mod with tweaks (2 days ago)
+- [fraktvred/fraktvlizer](https://github.com/fraktvred/fraktvlizer) - Desktop VJ application for live visuals, written in Rust (2 days ago)
+- [mattsumi/peggleport](https://github.com/mattsumi/peggleport) - Open source engine for Peggle Deluxe and Peggle Nights (5 days ago)
 
 #### 👯 Check out some of my recent followers
 
