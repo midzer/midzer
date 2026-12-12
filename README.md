@@ -14,11 +14,11 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 👷 Check out what I'm currently working on
 
-- [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (1 day ago)
-- [lokal-ninja/michigan](https://github.com/lokal-ninja/michigan) -  (2 weeks ago)
-- [lokal-ninja/argentina](https://github.com/lokal-ninja/argentina) -  (2 weeks ago)
-- [lokal-ninja/colombia](https://github.com/lokal-ninja/colombia) -  (2 weeks ago)
-- [lokal-ninja/mexico](https://github.com/lokal-ninja/mexico) -  (2 weeks ago)
+- [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (today)
+- [lokal-ninja/austria](https://github.com/lokal-ninja/austria) -  (today)
+- [lokal-ninja/switzerland](https://github.com/lokal-ninja/switzerland) -  (today)
+- [lokal-ninja/baden-wuerttemberg](https://github.com/lokal-ninja/baden-wuerttemberg) -  (today)
+- [lokal-ninja/brandenburg](https://github.com/lokal-ninja/brandenburg) -  (today)
 
 #### 🌱 My latest projects
 
