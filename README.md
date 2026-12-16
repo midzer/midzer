@@ -14,11 +14,11 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 👷 Check out what I'm currently working on
 
-- [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (3 days ago)
-- [lokal-ninja/austria](https://github.com/lokal-ninja/austria) -  (3 days ago)
-- [lokal-ninja/switzerland](https://github.com/lokal-ninja/switzerland) -  (3 days ago)
-- [lokal-ninja/brandenburg](https://github.com/lokal-ninja/brandenburg) -  (3 days ago)
-- [lokal-ninja/baden-wuerttemberg](https://github.com/lokal-ninja/baden-wuerttemberg) -  (3 days ago)
+- [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (4 days ago)
+- [lokal-ninja/austria](https://github.com/lokal-ninja/austria) -  (4 days ago)
+- [lokal-ninja/switzerland](https://github.com/lokal-ninja/switzerland) -  (4 days ago)
+- [lokal-ninja/brandenburg](https://github.com/lokal-ninja/brandenburg) -  (4 days ago)
+- [lokal-ninja/baden-wuerttemberg](https://github.com/lokal-ninja/baden-wuerttemberg) -  (4 days ago)
 
 #### 🌱 My latest projects
 
@@ -30,12 +30,12 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 🔭 Latest releases I've contributed to
 
-- [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) ([1.0.2](https://github.com/nordstjernen-web/weststar-sdl-browser/releases/tag/1.0.2), 5 days ago) - Weststar web browser, implemented in C, using SDL.
+- [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) ([1.0.2](https://github.com/nordstjernen-web/weststar-sdl-browser/releases/tag/1.0.2), 6 days ago) - Weststar web browser, implemented in C, using SDL.
 - [midzer/tobii](https://github.com/midzer/tobii) ([v3.2.1](https://github.com/midzer/tobii/releases/tag/v3.2.1), 1 month ago) - An accessible, open-source lightbox with no dependencies
 
 #### 🔨 Latest Pull Requests I published
 
-- [prevent window recreation](https://github.com/nordstjernen-web/weststar-sdl-browser/pull/20) on [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) (5 days ago)
+- [prevent window recreation](https://github.com/nordstjernen-web/weststar-sdl-browser/pull/20) on [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) (6 days ago)
 - [improve load performance](https://github.com/opengaming/osgameclones/pull/4728) on [opengaming/osgameclones](https://github.com/opengaming/osgameclones) (7 months ago)
 - [showreels in lightbox](https://github.com/godotengine/godot-website/pull/1146) on [godotengine/godot-website](https://github.com/godotengine/godot-website) (1 year ago)
 - [update lightbox](https://github.com/godotengine/godot-website/pull/1145) on [godotengine/godot-website](https://github.com/godotengine/godot-website) (1 year ago)
@@ -43,7 +43,7 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 📜 My recent blog posts
 
-- [https://midzer.de/the-longest-yard](https://midzer.de/the-longest-yard) (5 days ago)
+- [https://midzer.de/the-longest-yard](https://midzer.de/the-longest-yard) (6 days ago)
 - [https://midzer.de/stories-from-lalaland](https://midzer.de/stories-from-lalaland) (4 months ago)
 - [https://midzer.de/trigger-words](https://midzer.de/trigger-words) (5 months ago)
 - [https://midzer.de/winter-mood](https://midzer.de/winter-mood) (1 year ago)
@@ -57,11 +57,11 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### ⭐ Recent stars
 
-- [apancik/lgeneral-sdl2](https://github.com/apancik/lgeneral-sdl2) (2 days ago)
-- [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) - Weststar web browser, implemented in C, using SDL. (5 days ago)
-- [sevenfm/Ja2_fix](https://github.com/sevenfm/Ja2_fix) (6 days ago)
-- [sevenfm/SDO_AI](https://github.com/sevenfm/SDO_AI) - Stock Data Overhaul mod with tweaks (6 days ago)
-- [fraktvred/fraktvlizer](https://github.com/fraktvred/fraktvlizer) - Desktop VJ application for live visuals, written in Rust (6 days ago)
+- [apancik/lgeneral-sdl2](https://github.com/apancik/lgeneral-sdl2) (3 days ago)
+- [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) - Weststar web browser, implemented in C, using SDL. (6 days ago)
+- [sevenfm/Ja2_fix](https://github.com/sevenfm/Ja2_fix) (1 week ago)
+- [sevenfm/SDO_AI](https://github.com/sevenfm/SDO_AI) - Stock Data Overhaul mod with tweaks (1 week ago)
+- [fraktvred/fraktvlizer](https://github.com/fraktvred/fraktvlizer) - Desktop VJ application for live visuals, written in Rust (1 week ago)
 
 #### 👯 Check out some of my recent followers
 
