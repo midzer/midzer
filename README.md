@@ -15,10 +15,10 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 #### 👷 Check out what I'm currently working on
 
 - [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (3 days ago)
-- [lokal-ninja/thueringen](https://github.com/lokal-ninja/thueringen) -  (1 week ago)
+- [lokal-ninja/south-africa](https://github.com/lokal-ninja/south-africa) -  (1 week ago)
+- [lokal-ninja/brandenburg](https://github.com/lokal-ninja/brandenburg) -  (1 week ago)
 - [lokal-ninja/switzerland](https://github.com/lokal-ninja/switzerland) -  (1 week ago)
 - [lokal-ninja/baden-wuerttemberg](https://github.com/lokal-ninja/baden-wuerttemberg) -  (1 week ago)
-- [lokal-ninja/brandenburg](https://github.com/lokal-ninja/brandenburg) -  (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -43,11 +43,11 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 📜 My recent blog posts
 
+- [https://midzer.de/ohja](https://midzer.de/ohja) (today)
 - [https://midzer.de/the-longest-yard](https://midzer.de/the-longest-yard) (1 week ago)
 - [https://midzer.de/stories-from-lalaland](https://midzer.de/stories-from-lalaland) (4 months ago)
 - [https://midzer.de/trigger-words](https://midzer.de/trigger-words) (5 months ago)
 - [https://midzer.de/winter-mood](https://midzer.de/winter-mood) (1 year ago)
-- [https://midzer.de/a-retrospective-about-blogging-for-a-decade](https://midzer.de/a-retrospective-about-blogging-for-a-decade) (1 year ago)
 
 #### 📓 Gists I wrote
 
