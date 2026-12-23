@@ -30,8 +30,8 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 🔭 Latest releases I've contributed to
 
+- [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) ([1.0.3](https://github.com/nordstjernen-web/weststar-sdl-browser/releases/tag/1.0.3), today) - Weststar web browser, implemented in C, using SDL.
 - [midzer/tobii](https://github.com/midzer/tobii) ([v3.3.0](https://github.com/midzer/tobii/releases/tag/v3.3.0), 6 days ago) - An accessible, open-source lightbox with no dependencies
-- [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) ([1.0.2](https://github.com/nordstjernen-web/weststar-sdl-browser/releases/tag/1.0.2), 1 week ago) - Weststar web browser, implemented in C, using SDL.
 
 #### 🔨 Latest Pull Requests I published
 
