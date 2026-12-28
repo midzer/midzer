@@ -14,11 +14,11 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 👷 Check out what I'm currently working on
 
-- [lokal-ninja/poitou-charentes](https://github.com/lokal-ninja/poitou-charentes) -  (1 day ago)
-- [lokal-ninja/austria](https://github.com/lokal-ninja/austria) -  (1 day ago)
-- [lokal-ninja/brandenburg](https://github.com/lokal-ninja/brandenburg) -  (1 day ago)
-- [lokal-ninja/switzerland](https://github.com/lokal-ninja/switzerland) -  (1 day ago)
-- [lokal-ninja/bremen](https://github.com/lokal-ninja/bremen) -  (1 day ago)
+- [lokal-ninja/poitou-charentes](https://github.com/lokal-ninja/poitou-charentes) -  (2 days ago)
+- [lokal-ninja/austria](https://github.com/lokal-ninja/austria) -  (2 days ago)
+- [lokal-ninja/brandenburg](https://github.com/lokal-ninja/brandenburg) -  (2 days ago)
+- [lokal-ninja/switzerland](https://github.com/lokal-ninja/switzerland) -  (2 days ago)
+- [lokal-ninja/bremen](https://github.com/lokal-ninja/bremen) -  (2 days ago)
 
 #### 🌱 My latest projects
 
@@ -30,7 +30,7 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 🔭 Latest releases I've contributed to
 
-- [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) ([1.0.3](https://github.com/nordstjernen-web/weststar-sdl-browser/releases/tag/1.0.3), 4 days ago) - Weststar web browser, implemented in C, using SDL.
+- [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) ([1.0.3](https://github.com/nordstjernen-web/weststar-sdl-browser/releases/tag/1.0.3), 5 days ago) - Weststar web browser, implemented in C, using SDL.
 - [midzer/tobii](https://github.com/midzer/tobii) ([v3.3.0](https://github.com/midzer/tobii/releases/tag/v3.3.0), 1 week ago) - An accessible, open-source lightbox with no dependencies
 
 #### 🔨 Latest Pull Requests I published
@@ -46,7 +46,7 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 - [https://midzer.de/ohja](https://midzer.de/ohja) (1 week ago)
 - [https://midzer.de/the-longest-yard](https://midzer.de/the-longest-yard) (2 weeks ago)
 - [https://midzer.de/stories-from-lalaland](https://midzer.de/stories-from-lalaland) (5 months ago)
-- [https://midzer.de/trigger-words](https://midzer.de/trigger-words) (5 months ago)
+- [https://midzer.de/trigger-words](https://midzer.de/trigger-words) (6 months ago)
 - [https://midzer.de/winter-mood](https://midzer.de/winter-mood) (1 year ago)
 
 #### 📓 Gists I wrote
@@ -57,7 +57,7 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### ⭐ Recent stars
 
-- [sparkstar/no-more-regret](https://github.com/sparkstar/no-more-regret) - A decompiled, enhanced port of Crusader: No Remorse and No Regret to C&#43;&#43;20 and SDL 3. Game data not included. (2 days ago)
+- [sparkstar/no-more-regret](https://github.com/sparkstar/no-more-regret) - A decompiled, enhanced port of Crusader: No Remorse and No Regret to C&#43;&#43;20 and SDL 3. Game data not included. (3 days ago)
 - [apancik/lgeneral-sdl2](https://github.com/apancik/lgeneral-sdl2) (2 weeks ago)
 - [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) - Weststar web browser, implemented in C, using SDL. (2 weeks ago)
 - [sevenfm/Ja2_fix](https://github.com/sevenfm/Ja2_fix) (2 weeks ago)
