@@ -14,19 +14,19 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 👷 Check out what I'm currently working on
 
+- [midzer/ja2-cealed](https://github.com/midzer/ja2-cealed) - Faithful SDL2 port of original Jagged Alliance 2 source (today)
 - [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (1 day ago)
-- [lokal-ninja/south-africa](https://github.com/lokal-ninja/south-africa) -  (3 days ago)
+- [lokal-ninja/rheinland-pfalz](https://github.com/lokal-ninja/rheinland-pfalz) -  (3 days ago)
 - [lokal-ninja/switzerland](https://github.com/lokal-ninja/switzerland) -  (3 days ago)
 - [lokal-ninja/brandenburg](https://github.com/lokal-ninja/brandenburg) -  (3 days ago)
-- [lokal-ninja/florida](https://github.com/lokal-ninja/florida) -  (3 days ago)
 
 #### 🌱 My latest projects
 
+- [midzer/ja2-cealed](https://github.com/midzer/ja2-cealed) - Faithful SDL2 port of original Jagged Alliance 2 source
 - [midzer/bloboats](https://github.com/midzer/bloboats) - Bloboats, a boat racing game with blob physics
 - [midzer/breeze2k](https://github.com/midzer/breeze2k) - Faithful Tempest 2000 clone in C
 - [midzer/diday-dachau](https://github.com/midzer/diday-dachau) - 
 - [midzer/civ4bot](https://github.com/midzer/civ4bot) - Serve quotes from Civilization 4 to a mastodon instance
-- [midzer/ja2map](https://github.com/midzer/ja2map) - Zoomable Jagged Alliance 2 Radarmap
 
 #### 🔭 Latest releases I've contributed to
 
