@@ -14,24 +14,24 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 👷 Check out what I'm currently working on
 
-- [lokal-ninja/poitou-charentes](https://github.com/lokal-ninja/poitou-charentes) -  (2 days ago)
-- [lokal-ninja/austria](https://github.com/lokal-ninja/austria) -  (2 days ago)
-- [lokal-ninja/brandenburg](https://github.com/lokal-ninja/brandenburg) -  (2 days ago)
-- [lokal-ninja/switzerland](https://github.com/lokal-ninja/switzerland) -  (2 days ago)
-- [lokal-ninja/bremen](https://github.com/lokal-ninja/bremen) -  (2 days ago)
+- [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (1 day ago)
+- [lokal-ninja/south-africa](https://github.com/lokal-ninja/south-africa) -  (3 days ago)
+- [lokal-ninja/switzerland](https://github.com/lokal-ninja/switzerland) -  (3 days ago)
+- [lokal-ninja/brandenburg](https://github.com/lokal-ninja/brandenburg) -  (3 days ago)
+- [lokal-ninja/florida](https://github.com/lokal-ninja/florida) -  (3 days ago)
 
 #### 🌱 My latest projects
 
+- [midzer/bloboats](https://github.com/midzer/bloboats) - Bloboats, a boat racing game with blob physics
+- [midzer/breeze2k](https://github.com/midzer/breeze2k) - Faithful Tempest 2000 clone in C
 - [midzer/diday-dachau](https://github.com/midzer/diday-dachau) - 
 - [midzer/civ4bot](https://github.com/midzer/civ4bot) - Serve quotes from Civilization 4 to a mastodon instance
 - [midzer/ja2map](https://github.com/midzer/ja2map) - Zoomable Jagged Alliance 2 Radarmap
-- [midzer/minislug](https://github.com/midzer/minislug) - Metal Slug clone in SDL2
-- [midzer/mazeofgalious](https://github.com/midzer/mazeofgalious) - Originally a Konami game for the MSX computer system
 
 #### 🔭 Latest releases I've contributed to
 
-- [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) ([1.0.3](https://github.com/nordstjernen-web/weststar-sdl-browser/releases/tag/1.0.3), 5 days ago) - Weststar web browser, implemented in C, using SDL.
-- [midzer/tobii](https://github.com/midzer/tobii) ([v3.3.0](https://github.com/midzer/tobii/releases/tag/v3.3.0), 1 week ago) - An accessible, open-source lightbox with no dependencies
+- [midzer/tobii](https://github.com/midzer/tobii) ([v3.3.1](https://github.com/midzer/tobii/releases/tag/v3.3.1), 1 day ago) - An accessible, open-source lightbox with no dependencies
+- [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) ([1.0.3](https://github.com/nordstjernen-web/weststar-sdl-browser/releases/tag/1.0.3), 6 days ago) - Weststar web browser, implemented in C, using SDL.
 
 #### 🔨 Latest Pull Requests I published
 
@@ -57,7 +57,7 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### ⭐ Recent stars
 
-- [sparkstar/no-more-regret](https://github.com/sparkstar/no-more-regret) - A decompiled, enhanced port of Crusader: No Remorse and No Regret to C&#43;&#43;20 and SDL 3. Game data not included. (3 days ago)
+- [sparkstar/no-more-regret](https://github.com/sparkstar/no-more-regret) - A decompiled, enhanced port of Crusader: No Remorse and No Regret to C&#43;&#43;20 and SDL 3. Game data not included. (4 days ago)
 - [apancik/lgeneral-sdl2](https://github.com/apancik/lgeneral-sdl2) (2 weeks ago)
 - [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) - Weststar web browser, implemented in C, using SDL. (2 weeks ago)
 - [sevenfm/Ja2_fix](https://github.com/sevenfm/Ja2_fix) (2 weeks ago)
