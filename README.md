@@ -16,7 +16,7 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 - [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (today)
 - [midzer/ja2-cealed](https://github.com/midzer/ja2-cealed) - Faithful SDL2 port of original Jagged Alliance 2 source (1 day ago)
-- [lokal-ninja/liberia](https://github.com/lokal-ninja/liberia) -  (5 days ago)
+- [lokal-ninja/ghana](https://github.com/lokal-ninja/ghana) -  (5 days ago)
 - [lokal-ninja/brandenburg](https://github.com/lokal-ninja/brandenburg) -  (5 days ago)
 - [lokal-ninja/switzerland](https://github.com/lokal-ninja/switzerland) -  (5 days ago)
 
@@ -35,11 +35,11 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 🔨 Latest Pull Requests I published
 
+- [Web port](https://github.com/viewizard/astromenace/pull/54) on [viewizard/astromenace](https://github.com/viewizard/astromenace) (today)
+- [Web port](https://github.com/jorio/CroMagRally/pull/26) on [jorio/CroMagRally](https://github.com/jorio/CroMagRally) (today)
 - [prevent window recreation](https://github.com/nordstjernen-web/weststar-sdl-browser/pull/20) on [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) (3 weeks ago)
 - [improve load performance](https://github.com/opengaming/osgameclones/pull/4728) on [opengaming/osgameclones](https://github.com/opengaming/osgameclones) (8 months ago)
 - [showreels in lightbox](https://github.com/godotengine/godot-website/pull/1146) on [godotengine/godot-website](https://github.com/godotengine/godot-website) (1 year ago)
-- [update lightbox](https://github.com/godotengine/godot-website/pull/1145) on [godotengine/godot-website](https://github.com/godotengine/godot-website) (1 year ago)
-- [optimize main loop](https://github.com/JoseTomasTocino/freegemas/pull/45) on [JoseTomasTocino/freegemas](https://github.com/JoseTomasTocino/freegemas) (2 years ago)
 
 #### 📜 My recent blog posts
 
