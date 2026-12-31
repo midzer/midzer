@@ -14,19 +14,19 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 👷 Check out what I'm currently working on
 
+- [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (today)
 - [midzer/ja2-cealed](https://github.com/midzer/ja2-cealed) - Faithful SDL2 port of original Jagged Alliance 2 source (1 day ago)
-- [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (3 days ago)
-- [lokal-ninja/poitou-charentes](https://github.com/lokal-ninja/poitou-charentes) -  (5 days ago)
+- [lokal-ninja/liberia](https://github.com/lokal-ninja/liberia) -  (5 days ago)
 - [lokal-ninja/brandenburg](https://github.com/lokal-ninja/brandenburg) -  (5 days ago)
 - [lokal-ninja/switzerland](https://github.com/lokal-ninja/switzerland) -  (5 days ago)
 
 #### 🌱 My latest projects
 
+- [midzer/pvz-vanilla-sdl](https://github.com/midzer/pvz-vanilla-sdl) - 
 - [midzer/ja2-fieldstrip](https://github.com/midzer/ja2-fieldstrip) - How Jagged Alliance 2 really works
 - [midzer/ja2-cealed](https://github.com/midzer/ja2-cealed) - Faithful SDL2 port of original Jagged Alliance 2 source
 - [midzer/bloboats](https://github.com/midzer/bloboats) - Bloboats, a boat racing game with blob physics
 - [midzer/breeze2k](https://github.com/midzer/breeze2k) - Faithful Tempest 2000 clone in C
-- [midzer/diday-dachau](https://github.com/midzer/diday-dachau) - 
 
 #### 🔭 Latest releases I've contributed to
 
