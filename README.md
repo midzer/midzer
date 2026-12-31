@@ -14,11 +14,11 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 👷 Check out what I'm currently working on
 
-- [midzer/ja2-cealed](https://github.com/midzer/ja2-cealed) - Faithful SDL2 port of original Jagged Alliance 2 source (today)
-- [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (2 days ago)
-- [lokal-ninja/rheinland-pfalz](https://github.com/lokal-ninja/rheinland-pfalz) -  (4 days ago)
-- [lokal-ninja/brandenburg](https://github.com/lokal-ninja/brandenburg) -  (4 days ago)
-- [lokal-ninja/switzerland](https://github.com/lokal-ninja/switzerland) -  (4 days ago)
+- [midzer/ja2-cealed](https://github.com/midzer/ja2-cealed) - Faithful SDL2 port of original Jagged Alliance 2 source (1 day ago)
+- [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (3 days ago)
+- [lokal-ninja/poitou-charentes](https://github.com/lokal-ninja/poitou-charentes) -  (5 days ago)
+- [lokal-ninja/brandenburg](https://github.com/lokal-ninja/brandenburg) -  (5 days ago)
+- [lokal-ninja/switzerland](https://github.com/lokal-ninja/switzerland) -  (5 days ago)
 
 #### 🌱 My latest projects
 
@@ -30,12 +30,12 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 🔭 Latest releases I've contributed to
 
-- [midzer/tobii](https://github.com/midzer/tobii) ([v3.3.1](https://github.com/midzer/tobii/releases/tag/v3.3.1), 2 days ago) - An accessible, open-source lightbox with no dependencies
+- [midzer/tobii](https://github.com/midzer/tobii) ([v3.3.1](https://github.com/midzer/tobii/releases/tag/v3.3.1), 3 days ago) - An accessible, open-source lightbox with no dependencies
 - [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) ([1.0.3](https://github.com/nordstjernen-web/weststar-sdl-browser/releases/tag/1.0.3), 1 week ago) - Weststar web browser, implemented in C, using SDL.
 
 #### 🔨 Latest Pull Requests I published
 
-- [prevent window recreation](https://github.com/nordstjernen-web/weststar-sdl-browser/pull/20) on [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) (2 weeks ago)
+- [prevent window recreation](https://github.com/nordstjernen-web/weststar-sdl-browser/pull/20) on [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) (3 weeks ago)
 - [improve load performance](https://github.com/opengaming/osgameclones/pull/4728) on [opengaming/osgameclones](https://github.com/opengaming/osgameclones) (8 months ago)
 - [showreels in lightbox](https://github.com/godotengine/godot-website/pull/1146) on [godotengine/godot-website](https://github.com/godotengine/godot-website) (1 year ago)
 - [update lightbox](https://github.com/godotengine/godot-website/pull/1145) on [godotengine/godot-website](https://github.com/godotengine/godot-website) (1 year ago)
@@ -44,7 +44,7 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 #### 📜 My recent blog posts
 
 - [https://midzer.de/ohja](https://midzer.de/ohja) (1 week ago)
-- [https://midzer.de/the-longest-yard](https://midzer.de/the-longest-yard) (2 weeks ago)
+- [https://midzer.de/the-longest-yard](https://midzer.de/the-longest-yard) (3 weeks ago)
 - [https://midzer.de/stories-from-lalaland](https://midzer.de/stories-from-lalaland) (5 months ago)
 - [https://midzer.de/trigger-words](https://midzer.de/trigger-words) (6 months ago)
 - [https://midzer.de/winter-mood](https://midzer.de/winter-mood) (1 year ago)
@@ -57,11 +57,11 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### ⭐ Recent stars
 
-- [alexmyczko/eskimo](https://github.com/alexmyczko/eskimo) - Eskimo Fishing Trip (today)
-- [zhinea/tinydroid](https://github.com/zhinea/tinydroid) - An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. (1 day ago)
-- [sparkstar/no-more-regret](https://github.com/sparkstar/no-more-regret) - A decompiled, enhanced port of Crusader: No Remorse and No Regret to C&#43;&#43;20 and SDL 3. Game data not included. (5 days ago)
+- [alexmyczko/eskimo](https://github.com/alexmyczko/eskimo) - Eskimo Fishing Trip (1 day ago)
+- [zhinea/tinydroid](https://github.com/zhinea/tinydroid) - An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. (2 days ago)
+- [sparkstar/no-more-regret](https://github.com/sparkstar/no-more-regret) - A decompiled, enhanced port of Crusader: No Remorse and No Regret to C&#43;&#43;20 and SDL 3. Game data not included. (6 days ago)
 - [apancik/lgeneral-sdl2](https://github.com/apancik/lgeneral-sdl2) (2 weeks ago)
-- [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) - Weststar web browser, implemented in C, using SDL. (2 weeks ago)
+- [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) - Weststar web browser, implemented in C, using SDL. (3 weeks ago)
 
 #### 👯 Check out some of my recent followers
 
