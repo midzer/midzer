@@ -35,11 +35,11 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 🔨 Latest Pull Requests I published
 
+- [Web port (2nd try)](https://github.com/dxx-rebirth/dxx-rebirth/pull/956) on [dxx-rebirth/dxx-rebirth](https://github.com/dxx-rebirth/dxx-rebirth) (today)
+- [Web port](https://github.com/ptitSeb/friking-shark/pull/23) on [ptitSeb/friking-shark](https://github.com/ptitSeb/friking-shark) (today)
 - [Web port](https://github.com/viewizard/astromenace/pull/54) on [viewizard/astromenace](https://github.com/viewizard/astromenace) (1 day ago)
 - [Web port](https://github.com/jorio/CroMagRally/pull/26) on [jorio/CroMagRally](https://github.com/jorio/CroMagRally) (1 day ago)
 - [prevent window recreation](https://github.com/nordstjernen-web/weststar-sdl-browser/pull/20) on [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) (3 weeks ago)
-- [improve load performance](https://github.com/opengaming/osgameclones/pull/4728) on [opengaming/osgameclones](https://github.com/opengaming/osgameclones) (8 months ago)
-- [showreels in lightbox](https://github.com/godotengine/godot-website/pull/1146) on [godotengine/godot-website](https://github.com/godotengine/godot-website) (1 year ago)
 
 #### 📜 My recent blog posts
 
@@ -57,11 +57,11 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### ⭐ Recent stars
 
+- [timlikesai/splash-m1](https://github.com/timlikesai/splash-m1) - Unofficial M1/M2 port of Inco&#39;s Splash (upstream is M3&#43; only): Metal kernels written for Apple7/8 GPUs, prebuilt releases. (today)
+- [Hypfer/Valetudo](https://github.com/Hypfer/Valetudo) - Cloud replacement for vacuum robots enabling local-only operation (today)
 - [alexmyczko/eskimo](https://github.com/alexmyczko/eskimo) - Eskimo Fishing Trip (2 days ago)
 - [zhinea/tinydroid](https://github.com/zhinea/tinydroid) - An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. (3 days ago)
 - [sparkstar/no-more-regret](https://github.com/sparkstar/no-more-regret) - A decompiled, enhanced port of Crusader: No Remorse and No Regret to C&#43;&#43;20 and SDL 3. Game data not included. (1 week ago)
-- [apancik/lgeneral-sdl2](https://github.com/apancik/lgeneral-sdl2) (2 weeks ago)
-- [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) - Weststar web browser, implemented in C, using SDL. (3 weeks ago)
 
 #### 👯 Check out some of my recent followers
 
