@@ -35,11 +35,11 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 🔨 Latest Pull Requests I published
 
+- [Web port](https://github.com/fabiangreffrath/taradino/pull/162) on [fabiangreffrath/taradino](https://github.com/fabiangreffrath/taradino) (today)
 - [Web port](https://github.com/OpenDUNE/OpenDUNE/pull/427) on [OpenDUNE/OpenDUNE](https://github.com/OpenDUNE/OpenDUNE) (today)
 - [Improve web port](https://github.com/pjasicek/OpenClaw/pull/230) on [pjasicek/OpenClaw](https://github.com/pjasicek/OpenClaw) (today)
 - [Web port](https://github.com/freeserf/freeserf/pull/615) on [freeserf/freeserf](https://github.com/freeserf/freeserf) (1 day ago)
 - [Web port (2nd try)](https://github.com/dxx-rebirth/dxx-rebirth/pull/956) on [dxx-rebirth/dxx-rebirth](https://github.com/dxx-rebirth/dxx-rebirth) (1 day ago)
-- [Web port](https://github.com/ptitSeb/friking-shark/pull/23) on [ptitSeb/friking-shark](https://github.com/ptitSeb/friking-shark) (1 day ago)
 
 #### 📜 My recent blog posts
 
