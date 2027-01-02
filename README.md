@@ -14,11 +14,11 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 👷 Check out what I'm currently working on
 
-- [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (today)
-- [midzer/ja2-cealed](https://github.com/midzer/ja2-cealed) - Faithful SDL2 port of original Jagged Alliance 2 source (2 days ago)
-- [lokal-ninja/poitou-charentes](https://github.com/lokal-ninja/poitou-charentes) -  (6 days ago)
-- [lokal-ninja/brandenburg](https://github.com/lokal-ninja/brandenburg) -  (6 days ago)
-- [lokal-ninja/switzerland](https://github.com/lokal-ninja/switzerland) -  (6 days ago)
+- [midzer/flimmerkiste](https://github.com/midzer/flimmerkiste) - My personal website (1 day ago)
+- [midzer/ja2-cealed](https://github.com/midzer/ja2-cealed) - Faithful SDL2 port of original Jagged Alliance 2 source (3 days ago)
+- [lokal-ninja/nebraska](https://github.com/lokal-ninja/nebraska) -  (1 week ago)
+- [lokal-ninja/switzerland](https://github.com/lokal-ninja/switzerland) -  (1 week ago)
+- [lokal-ninja/brandenburg](https://github.com/lokal-ninja/brandenburg) -  (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -30,16 +30,16 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### 🔭 Latest releases I've contributed to
 
-- [midzer/tobii](https://github.com/midzer/tobii) ([v3.3.1](https://github.com/midzer/tobii/releases/tag/v3.3.1), 4 days ago) - An accessible, open-source lightbox with no dependencies
+- [midzer/tobii](https://github.com/midzer/tobii) ([v3.4.0](https://github.com/midzer/tobii/releases/tag/v3.4.0), 1 day ago) - An accessible, open-source lightbox with no dependencies
 - [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) ([1.0.3](https://github.com/nordstjernen-web/weststar-sdl-browser/releases/tag/1.0.3), 1 week ago) - Weststar web browser, implemented in C, using SDL.
 
 #### 🔨 Latest Pull Requests I published
 
-- [Web port (2nd try)](https://github.com/dxx-rebirth/dxx-rebirth/pull/956) on [dxx-rebirth/dxx-rebirth](https://github.com/dxx-rebirth/dxx-rebirth) (today)
-- [Web port](https://github.com/ptitSeb/friking-shark/pull/23) on [ptitSeb/friking-shark](https://github.com/ptitSeb/friking-shark) (today)
-- [Web port](https://github.com/viewizard/astromenace/pull/54) on [viewizard/astromenace](https://github.com/viewizard/astromenace) (1 day ago)
-- [Web port](https://github.com/jorio/CroMagRally/pull/26) on [jorio/CroMagRally](https://github.com/jorio/CroMagRally) (1 day ago)
-- [prevent window recreation](https://github.com/nordstjernen-web/weststar-sdl-browser/pull/20) on [nordstjernen-web/weststar-sdl-browser](https://github.com/nordstjernen-web/weststar-sdl-browser) (3 weeks ago)
+- [Improve web port](https://github.com/pjasicek/OpenClaw/pull/230) on [pjasicek/OpenClaw](https://github.com/pjasicek/OpenClaw) (today)
+- [Web port](https://github.com/freeserf/freeserf/pull/615) on [freeserf/freeserf](https://github.com/freeserf/freeserf) (1 day ago)
+- [Web port (2nd try)](https://github.com/dxx-rebirth/dxx-rebirth/pull/956) on [dxx-rebirth/dxx-rebirth](https://github.com/dxx-rebirth/dxx-rebirth) (1 day ago)
+- [Web port](https://github.com/ptitSeb/friking-shark/pull/23) on [ptitSeb/friking-shark](https://github.com/ptitSeb/friking-shark) (1 day ago)
+- [Web port](https://github.com/viewizard/astromenace/pull/54) on [viewizard/astromenace](https://github.com/viewizard/astromenace) (2 days ago)
 
 #### 📜 My recent blog posts
 
@@ -57,11 +57,11 @@ Want your own self-generating profile page? Check out [readme-scribe](https://gi
 
 #### ⭐ Recent stars
 
-- [timlikesai/splash-m1](https://github.com/timlikesai/splash-m1) - Unofficial M1/M2 port of Inco&#39;s Splash (upstream is M3&#43; only): Metal kernels written for Apple7/8 GPUs, prebuilt releases. (today)
-- [Hypfer/Valetudo](https://github.com/Hypfer/Valetudo) - Cloud replacement for vacuum robots enabling local-only operation (today)
-- [alexmyczko/eskimo](https://github.com/alexmyczko/eskimo) - Eskimo Fishing Trip (2 days ago)
-- [zhinea/tinydroid](https://github.com/zhinea/tinydroid) - An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. (3 days ago)
-- [sparkstar/no-more-regret](https://github.com/sparkstar/no-more-regret) - A decompiled, enhanced port of Crusader: No Remorse and No Regret to C&#43;&#43;20 and SDL 3. Game data not included. (1 week ago)
+- [Dafenxz0/blooddesk](https://github.com/Dafenxz0/blooddesk) - Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs&#43;hbbr server, formal pkg/verify proofs, and zero-install 60 FPS browser viewer. (1 day ago)
+- [timlikesai/splash-m1](https://github.com/timlikesai/splash-m1) - Unofficial M1/M2 port of Inco&#39;s Splash (upstream is M3&#43; only): Metal kernels written for Apple7/8 GPUs, prebuilt releases. (1 day ago)
+- [Hypfer/Valetudo](https://github.com/Hypfer/Valetudo) - Cloud replacement for vacuum robots enabling local-only operation (1 day ago)
+- [alexmyczko/eskimo](https://github.com/alexmyczko/eskimo) - Eskimo Fishing Trip (3 days ago)
+- [zhinea/tinydroid](https://github.com/zhinea/tinydroid) - An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. (4 days ago)
 
 #### 👯 Check out some of my recent followers
 
